@@ -1,0 +1,3 @@
+Complicated Trees: an original Complicated Bees addon.
+Inspired by Forestry arboriculture (SirSengir and Forestry contributors).
+Complicated Bees is by ACCBDD and contributors. No Forestry source or assets are bundled.

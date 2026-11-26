@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "display_name": "Oak",
+  "source_sapling": "minecraft:oak_sapling",
+  "recognition": {
+    "leaves": [
+      "minecraft:oak_leaves"
+    ],
+    "logs": [
+      "minecraft:oak_log",
+      "minecraft:oak_wood"
+    ]
+  },
+  "growth": {
+    "type": "complicated_trees:configured_feature",
+    "feature": "minecraft:oak"
+  },
+  "default_genes": {}
+}

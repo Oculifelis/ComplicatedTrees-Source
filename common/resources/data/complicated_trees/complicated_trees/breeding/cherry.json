@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "parents": [
+    "complicated_trees:oak",
+    "complicated_trees:silver_birch"
+  ],
+  "result": "complicated_trees:cherry",
+  "chance": 0.08,
+  "conditions": []
+}

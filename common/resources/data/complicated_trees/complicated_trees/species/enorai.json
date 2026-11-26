@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "display_name": "Enorai",
+  "source_sapling": "complicated_trees:genetic_sapling",
+  "recognition": {
+    "leaves": [
+      "minecraft:azalea_leaves"
+    ],
+    "logs": [
+      "minecraft:stripped_birch_wood",
+      "minecraft:calcite",
+      "minecraft:white_stained_glass",
+      "minecraft:smooth_basalt"
+    ]
+  },
+  "soils": [
+    "#minecraft:dirt",
+    "minecraft:grass_block",
+    "minecraft:podzol",
+    "minecraft:mycelium",
+    "minecraft:moss_block",
+    "minecraft:farmland",
+    "minecraft:netherrack",
+    "minecraft:crimson_nylium",
+    "minecraft:warped_nylium",
+    "minecraft:end_stone"
+  ],
+  "growth": {
+    "type": "complicated_trees:fantastical",
+    "form": "complicated_trees:enorai",
+    "parameters": {
+      "min_height": 23,
+      "max_height": 29,
+      "min_spread": 10,
+      "max_spread": 13,
+      "min_branches": 3,
+      "max_branches": 6,
+      "density": 0.82,
+      "irregularity": 0.65
+    },
+    "palette": {
+      "wood": "minecraft:stripped_birch_wood",
+      "leaf": "minecraft:azalea_leaves",
+      "fruit": "minecraft:calcite",
+      "membrane": "minecraft:white_stained_glass",
+      "accent": "minecraft:smooth_basalt"
+    }
+  },
+  "default_genes": {}
+}

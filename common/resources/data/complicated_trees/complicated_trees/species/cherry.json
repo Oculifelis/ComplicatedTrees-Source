@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "display_name": "Cherry",
+  "source_sapling": "minecraft:cherry_sapling",
+  "recognition": {
+    "leaves": [
+      "minecraft:cherry_leaves"
+    ],
+    "logs": [
+      "minecraft:cherry_log",
+      "minecraft:cherry_wood"
+    ]
+  },
+  "growth": {
+    "type": "complicated_trees:configured_feature",
+    "feature": "minecraft:cherry"
+  },
+  "default_genes": {}
+}

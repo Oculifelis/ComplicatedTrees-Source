@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "display_name": "Birch",
+  "source_sapling": "minecraft:birch_sapling",
+  "recognition": {
+    "leaves": [
+      "minecraft:birch_leaves"
+    ],
+    "logs": [
+      "minecraft:birch_log",
+      "minecraft:birch_wood"
+    ]
+  },
+  "growth": {
+    "type": "complicated_trees:configured_feature",
+    "feature": "minecraft:birch"
+  },
+  "default_genes": {}
+}

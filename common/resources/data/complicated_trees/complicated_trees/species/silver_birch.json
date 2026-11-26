@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "display_name": "Silver Birch",
+  "source_sapling": "minecraft:birch_sapling",
+  "recognition": {
+    "leaves": [
+      "minecraft:birch_leaves"
+    ],
+    "logs": [
+      "minecraft:birch_log",
+      "minecraft:birch_wood"
+    ]
+  },
+  "growth": {
+    "type": "complicated_trees:configured_feature",
+    "feature": "minecraft:birch"
+  },
+  "default_genes": {
+    "complicated_trees:fertility": "complicated_trees:fertile",
+    "complicated_trees:maturation": "complicated_trees:quick"
+  }
+}

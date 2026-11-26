@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "parents": ["complicated_trees:oak", "complicated_trees:birch"],
+  "result": "orchard:acacia",
+  "chance": 0.1,
+  "priority": 0,
+  "conditions": []
+}

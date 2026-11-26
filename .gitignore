@@ -1,0 +1,9 @@
+/.gradle/
+/build/
+/runs/
+/logs/
+/dist/
+/dependencies/
+__pycache__/
+*.log
+/VERSION-CONTROL.md

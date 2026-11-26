@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "display_name": "Acacia",
+  "source_sapling": "minecraft:acacia_sapling",
+  "recognition": {
+    "leaves": ["minecraft:acacia_leaves"],
+    "logs": ["minecraft:acacia_log", "minecraft:acacia_wood"]
+  },
+  "growth": {"type": "complicated_trees:native_sapling"},
+  "default_genes": {
+    "complicated_trees:fertility": "complicated_trees:fertile"
+  }
+}
