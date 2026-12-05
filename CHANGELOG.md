@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0
+
+- Added JEI pages for tree crosses and tree species
+- Added moon phase, time, weather, height and nearby bee conditions for crosses
+- Added growth conditions for species
+- Added procedural tree shapes for datapack trees
+- Added textures for the Arborist's Analyzer and the Grafter
+- Fixed long tree names getting cut off on JEI pages
+
 ## 0.2.0-shapes.3 — expanded shape review, October 25, 2026
 
 - Eight new data-driven forms: Iridhel, Otheryn, Savael, Druven, Eshuun,
