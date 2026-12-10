@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- Fixed breaking leaves not triggering crosses on 1.20.1
+
 ## 0.2.0
 
 - Added JEI pages for tree crosses and tree species

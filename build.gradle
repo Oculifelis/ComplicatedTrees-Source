@@ -8,7 +8,7 @@ ext.classic=mcTarget=='1.20.1'
 ext.loaderVersion=['1.20.1':'1.20.1-47.4.28','1.21.1':'21.1.262','26.1.2':'26.1.2.122','26.2':'26.2.0.93'][mcTarget]
 if(loaderVersion==null) throw new GradleException("Unsupported Minecraft target '${mcTarget}' (${mcTarget.class})")
 apply plugin: classic?'net.neoforged.moddev.legacyforge':'net.neoforged.moddev'
-version="0.2.0+${mcTarget}"
+version="0.2.1+${mcTarget}"
 group='dev.complicatedtrees'
 base.archivesName="complicated-trees-${classic?'forge':'neoforge'}"
 layout.buildDirectory=file("build/${mcTarget}")
